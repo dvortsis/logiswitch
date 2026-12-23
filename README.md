@@ -92,3 +92,7 @@ When you press a key, the script sends the mouse to that slot first and then the
 Protocol details were checked against [Solaar](https://github.com/pwr-Solaar/Solaar) and [logitech-mx-easy-switch-sync](https://github.com/WowSyler/logitech-mx-easy-switch-sync). The idea of letting the keyboard lead is also used by [MouseFollow](https://github.com/DrOeti/MouseFollow).
 
 This project is not affiliated with or endorsed by Logitech.
+
+## License
+
+[MIT](LICENSE)
